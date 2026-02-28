@@ -1,0 +1,8 @@
+[2025-02-28] 项目分析结果：
+- 项目类型：Python项目
+- 使用MCP SDK：FastMCP (mcp[cli]>=1.5.0)
+- 通信协议：stdio
+- 作者：horw
+- 项目状态：活跃（Proof of Concept）
+- 判断为MCP服务端项目：是
+- 判断为SKILL项目：否[2025-02-28] 本地测试成功：检测到7个工具
